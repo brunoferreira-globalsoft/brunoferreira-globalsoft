@@ -1,10 +1,10 @@
-# Olá, sou o Bruno Ferreira 👋
+# Hi, I'm Bruno Ferreira 👋
 
-**Full-Stack Developer** na **Globalsoft**. Trabalho de ponta a ponta no desenvolvimento de aplicações web — desde interfaces dinâmicas em React até APIs robustas em .NET e modelação de bases de dados relacionais.
+**Full-Stack Developer** at **Globalsoft**. I work end-to-end on web applications — from dynamic interfaces in React to robust APIs in .NET and relational database modeling.
 
 ---
 
-### 💻 Stack & Tecnologias
+### 💻 Tech Stack
 
 **Frontend**
 <p>
@@ -19,7 +19,7 @@
   <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET" />
 </p>
 
-**Bases de Dados**
+**Databases**
 <p>
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
@@ -27,11 +27,11 @@
 
 ---
 
-### 🔧 No dia a dia
-- Desenvolvimento e manutenção de aplicações **Full-Stack** (React + .NET)
-- Criação e integração de **APIs REST**
-- Modelação, otimização de queries e gestão de **bases de dados relacionais**
-- Código limpo, revisões de *pull requests* e trabalho em equipa com Git
+### 🔧 What I Do
+- Develop and maintain **Full-Stack** web applications (React + .NET)
+- Build and integrate **REST APIs**
+- Design, query, and optimize **relational databases**
+- Write clean code, review pull requests, and collaborate with Git
 
 ---
 
